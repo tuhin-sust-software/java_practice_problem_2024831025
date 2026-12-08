@@ -1,3 +1,5 @@
+package practice_problem_01;
+
 import java.util.Scanner;
 
 public class TriangleArea {
@@ -12,5 +14,7 @@ public class TriangleArea {
 
         double area = 0.5 * base * height;
         System.out.println("Area of triangle: " + area);
+
+        sc.close();
     }
 }
