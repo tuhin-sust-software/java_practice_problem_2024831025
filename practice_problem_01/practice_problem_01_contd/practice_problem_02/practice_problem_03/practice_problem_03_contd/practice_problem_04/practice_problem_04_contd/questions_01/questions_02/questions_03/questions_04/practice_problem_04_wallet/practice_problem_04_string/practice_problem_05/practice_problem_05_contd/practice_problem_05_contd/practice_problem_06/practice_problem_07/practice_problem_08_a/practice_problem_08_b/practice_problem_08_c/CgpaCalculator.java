@@ -39,3 +39,7 @@ public class CgpaCalculator {
         }
     }
 }
+
+
+
+//add all practice problem//
